@@ -1,0 +1,55 @@
+/*
+Theme Name: José Firmino Construções
+Theme URI: https://josefirmino.pt
+Author: Paulo Ferreira
+Author URI: https://josefirmino.pt
+Description: Tema WordPress desenvolvido exclusivamente para a José Firmino Construções.
+Version: 0.1.0
+Requires at least: 6.6
+Tested up to: 6.9
+Requires PHP: 8.2
+Text Domain: jose-firmino
+*/
+
+/* ===========================================================
+   RESET
+=========================================================== */
+
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Inter,sans-serif;
+    background:#F4F1EC;
+    color:#2E2B2A;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    width:min(1200px,92%);
+    margin:auto;
+}
